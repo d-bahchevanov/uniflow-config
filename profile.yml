@@ -33,6 +33,7 @@ spring:
   topics:
     user-created: user-created
     user-deleted: user-deleted
+    user-updated: user-updated
     
 eureka:
   client:
