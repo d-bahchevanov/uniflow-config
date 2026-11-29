@@ -21,6 +21,7 @@ spring:
     topics:
       user-created: user-created
       user-deleted: user-deleted
+      user-updated: user-updated
     producer:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
@@ -38,7 +39,7 @@ security:
   jwt:
     token:
       secret-key: ${JWT_SECRET_KEY}
-      expire-length: 3000000000000
+      expire-length: 3000000
 
 logging:
   level:
